@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:43:18Z",
+ "updated": "2026-12-17T02:23:57Z",
  "items": [
   {
    "name": "Al Jazeera 2",
@@ -143,7 +143,7 @@
   },
   {
    "name": "Al Quran Al Kareem TV",
-   "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8",
+   "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
    "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
    "flags": []
   },
@@ -191,7 +191,7 @@
   },
   {
    "name": "Al Sunnah Al Nabawiyah TV",
-   "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8",
+   "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
    "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
    "flags": []
   },

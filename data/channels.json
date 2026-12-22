@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-22T08:52:18Z",
+ "updated": "2026-12-22T16:44:31Z",
  "items": [
-  {
-   "name": "Al Jazeera 2",
-   "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
-   "logo": "https://i.imgur.com/miq8O1Q.png",
-   "flags": []
-  },
   {
    "name": "Al Jazeera",
    "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
@@ -14,15 +8,21 @@
    "flags": []
   },
   {
-   "name": "Al Jazeera Mubasher 24",
-   "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
-   "logo": "https://i.imgur.com/LMCcIZ2.png",
+   "name": "Al Jazeera 2",
+   "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+   "logo": "https://i.imgur.com/miq8O1Q.png",
    "flags": []
   },
   {
    "name": "Al Jazeera Mubasher",
    "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
    "logo": "https://i.imgur.com/X80DQvF.png",
+   "flags": []
+  },
+  {
+   "name": "Al Jazeera Mubasher 24",
+   "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
+   "logo": "https://i.imgur.com/LMCcIZ2.png",
    "flags": []
   },
   {
@@ -40,15 +40,15 @@
    ]
   },
   {
-   "name": "Al Arabiya Business",
-   "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
-   "logo": "https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png",
-   "flags": []
-  },
-  {
    "name": "Al Arabiya Programs",
    "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
    "logo": "https://i.imgur.com/Hoc3cfO.png",
+   "flags": []
+  },
+  {
+   "name": "Al Arabiya Business",
+   "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+   "logo": "https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png",
    "flags": []
   },
   {
@@ -88,12 +88,6 @@
    "flags": []
   },
   {
-   "name": "Sky News Arabia SD",
-   "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
-   "logo": "https://i.imgur.com/SvjU4h6.png",
-   "flags": []
-  },
-  {
    "name": "Sky News Arabia Vertical",
    "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
    "logo": "https://i.imgur.com/FjtzQQs.png",
@@ -106,21 +100,27 @@
    "flags": []
   },
   {
+   "name": "Sky News Arabia SD",
+   "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
+   "logo": "https://i.imgur.com/SvjU4h6.png",
+   "flags": []
+  },
+  {
    "name": "TRT Arabi",
    "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
    "logo": "https://i.imgur.com/dEfI2M9.png",
    "flags": []
   },
   {
-   "name": "Al Araby TV 2",
-   "url": "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8",
-   "logo": "https://i.imgur.com/Gp5mNea.png",
-   "flags": []
-  },
-  {
    "name": "Al Araby TV",
    "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
    "logo": "https://i.imgur.com/YMqWEe4.png",
+   "flags": []
+  },
+  {
+   "name": "Al Araby TV 2",
+   "url": "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8",
+   "logo": "https://i.imgur.com/Gp5mNea.png",
    "flags": []
   },
   {
@@ -148,15 +148,27 @@
    "flags": []
   },
   {
+   "name": "Sharjah Radio Quran",
+   "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
+   "logo": "https://i.imgur.com/MxZlOvc.png",
+   "flags": []
+  },
+  {
    "name": "Alquran",
    "url": "https://ktvlive.online/stream/hls/ch1.m3u8",
    "logo": "https://i.imgur.com/lqVwrAF.png",
    "flags": []
   },
   {
-   "name": "Bahrain Quran",
-   "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
-   "logo": "https://i.imgur.com/er5hOK4.png",
+   "name": "Qatar TV The Holy Quran",
+   "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8",
+   "logo": "https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg",
+   "flags": []
+  },
+  {
+   "name": "Iqraa Quran",
+   "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
+   "logo": "https://i.imgur.com/HPVsIa4.png",
    "flags": []
   },
   {
@@ -172,21 +184,9 @@
    "flags": []
   },
   {
-   "name": "Iqraa Quran",
-   "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
-   "logo": "https://i.imgur.com/HPVsIa4.png",
-   "flags": []
-  },
-  {
-   "name": "Qatar TV The Holy Quran",
-   "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8",
-   "logo": "https://www.qmc.qa/img/LiveChannels/1ca67a44-9290-4b2a-8a16-d8c6e2260816.jpg",
-   "flags": []
-  },
-  {
-   "name": "Sharjah Radio Quran",
-   "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
-   "logo": "https://i.imgur.com/MxZlOvc.png",
+   "name": "Bahrain Quran",
+   "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
+   "logo": "https://i.imgur.com/er5hOK4.png",
    "flags": []
   },
   {
